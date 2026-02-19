@@ -9,7 +9,6 @@ client/.env
 server/.env
 
 # Uploads (optional - if not required in repo)
-server/uploads/
 
 # Logs
 npm-debug.log*
